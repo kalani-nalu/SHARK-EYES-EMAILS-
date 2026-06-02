@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<title>Shark Eyes — [CAMPAIGN NAME]</title>
+<!--
+====================================================
+  SHARK EYES — MASTER EMAIL TEMPLATE
+  Version: 1.0 · No red · Teal accent only
+  Compatible: Klaviyo drag-and-drop + HTML editor
+  Max width: 600px · Mobile-first
+====================================================
+
+  BRAND COLOURS:
+  Deep Ocean Navy   #0D1B2A
+  Black             #111111
+  Charcoal          #2B2D31
+  Off White         #F5F5F5
+  Muted Ocean Blue  #5B748A
+  Steel Grey        #7C8792
+  Signature Teal    #00C2C7  ← CTA / accent / logo line ONLY
+
+  KLAVIYO BLOCKS — each section is one drag-and-drop block:
+  [BLOCK 1]  Header / Logo bar
+  [BLOCK 2]  Hero image with overlay copy
+  [BLOCK 3]  Announcement bar (optional)
+  [BLOCK 4]  Body copy section (white bg)
+  [BLOCK 5]  Product grid (3-column)
+  [BLOCK 6]  Review / social proof
+  [BLOCK 7]  Category tiles (2-column)
+  [BLOCK 8]  Final CTA section
+  [BLOCK 9]  Footer
+
+  IMAGE DIRECTION (replace [IMAGE URL HERE] with hosted URLs):
+  - Hero:     Full-width ocean action shot (surfer/diver/spearo) — dark, dramatic, real
+  - Product:  Clean white bg or water-texture bg, product centred, technical detail visible
+  - Category: Lifestyle environment shots — coastline, ocean, gear in use
+  - Footer:   No image needed
+====================================================
+-->
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #E0E2E4; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding: 20px 0; -webkit-font-smoothing: antialiased; }
+
+/* ── WRAPPER ── */
+.wrap { display: flex; flex-direction: column; align-items: center; gap: 0; }
+.em { width: 100%; max-width: 600px; border-radius: 2px; overflow: hidden; }
+
+/* ─────────────────────────────────────────
+   [BLOCK 1] HEADER / LOGO BAR
+   Klaviyo: Image block — logo PNG centred
+   Background: Deep Ocean Navy
+   ───────────────────────────────────────── */
+.em-hdr {
+  background: #0D1B2A;
+  padding: 18px 24px;
+  text-align: center;
+  border-bottom: 2px solid #00C2C7;
+}
+.em-hdr-logo {
+  display: inline-block;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #F5F5F5;
+}
+/* Replace with: <img src="[LOGO URL HERE]" height="28" alt="Shark Eyes"> */
+
+/* ─────────────────────────────────────────
+   [BLOCK 2] HERO IMAGE WITH OVERLAY COPY
+   Klaviyo: Image block + text overlay
+   Image: Full-width ocean action — 600×420px minimum
+   ───────────────────────────────────────── */
+.em-hero { position: relative; overflow: hidden; min-height: 380px; background: #0D1B2A; }
+.em-hero img { width: 100%; display: block; }
+.em-hero-placeholder {
+  width: 100%;
+  height: 420px;
+  background: linear-gradient(160deg, #0D1B2A 0%, #162c40 40%, #1a3a52 70%, #0D1B2A 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #5B748A;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.em-scrim {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.45) 40%, rgba(0,0,0,0.10) 65%, rgba(0,0,0,0) 80%),
+    linear-gradient(0deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 45%);
+  display: flex; align-items: flex-end; padding: 0 28px 28px;
+}
+.em-scrim-inner { max-width: 68%; }
+.em-kicker {
+  font-size: 9px; font-weight: 700; letter-spacing: 0.36em;
+  text-transform: uppercase; color: #00C2C7; margin-bottom: 10px; display: block;
+}
+.em-headline {
+  font-size: 36px; font-weight: 800; color: #F5F5F5;
+  text-transform: uppercase; line-height: 0.95;
+  letter-spacing: -0.5px; margin-bottom: 12px;
+}
+.em-headline span { color: #00C2C7; }
+.em-tagline {
+  font-size: 13px; color: rgba(255,255,255,0.88);
+  margin-bottom: 20px; display: block; line-height: 1.5;
+}
+.em-hero-btn {
+  display: inline-block; background: #00C2C7; color: #0D1B2A;
+  font-size: 9px; font-weight: 700; letter-spacing: 0.32em;
+  text-transform: uppercase; padding: 10px 22px;
+  text-decoration: none; border-radius: 1px;
+}
+
+/* ─────────────────────────────────────────
+   [BLOCK 3] ANNOUNCEMENT BAR (optional)
+   Klaviyo: Text block
+   Use for: sale % off / shipping offer / date
+   ───────────────────────────────────────── */
+.em-bar {
+  background: #00C2C7; padding: 13px 24px; text-align: center;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.22em;
+  text-transform: uppercase; color: #0D1B2A;
+}
+/* Remove this block if not needed */
+
+/* ─────────────────────────────────────────
+   [BLOCK 4] BODY COPY
+   Klaviyo: Text block
+   Background: Off white — main messaging area
+   ───────────────────────────────────────── */
+.em-body { background: #F5F5F5; padding: 44px 40px 40px; text-align: center; }
+.em-body-eye {
+  font-size: 9px; font-weight: 600; letter-spacing: 0.28em;
+  text-transform: uppercase; color: #7C8792; margin-bottom: 14px;
+}
+.em-body-h2 {
+  font-size: 26px; font-weight: 800; text-transform: uppercase;
+  color: #0D1B2A; letter-spacing: -0.3px; line-height: 1.05; margin-bottom: 16px;
+}
+.em-body-p {
+  font-size: 15px; line-height: 1.85; color: #2B2D31;
+  max-width: 480px; margin: 0 auto;
+}
+.em-body-p + .em-body-p { margin-top: 10px; }
+.em-body-btn {
+  display: inline-block; background: #0D1B2A; color: #F5F5F5;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.32em;
+  text-transform: uppercase; padding: 15px 38px;
+  text-decoration: none; border-radius: 1px; margin-top: 28px;
+}
+.em-body-btn:hover { background: #00C2C7; color: #0D1B2A; }
+.em-body-sec {
+  display: block; margin-top: 14px; font-size: 11px; color: #5B748A;
+  text-decoration: underline; letter-spacing: 0.08em;
+}
+
+/* ─────────────────────────────────────────
+   [BLOCK 5] PRODUCT GRID (3-column)
+   Klaviyo: Image + text block × 3 columns
+   Image: 600×260px tall product cards
+   ───────────────────────────────────────── */
+.em-products { background: #0D1B2A; padding: 32px 12px 36px; }
+.em-prod-lbl {
+  font-size: 9px; font-weight: 700; letter-spacing: 0.32em;
+  text-transform: uppercase; color: #5B748A; text-align: center; margin-bottom: 6px;
+}
+.em-prod-h { 
+  font-size: 18px; font-weight: 800; text-transform: uppercase;
+  color: #F5F5F5; text-align: center; margin-bottom: 16px; letter-spacing: -0.2px;
+}
+.em-prod-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; }
+.em-prod-card { position: relative; overflow: hidden; border-radius: 1px; }
+.em-prod-img { width: 100%; display: block; height: 240px; object-fit: cover; object-position: center top; }
+.em-prod-img-placeholder {
+  width: 100%; height: 240px; background: #162c40;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 9px; color: #5B748A; letter-spacing: 0.15em; text-transform: uppercase;
+}
+.em-prod-card-overlay {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,0.94) 0%, rgba(0,0,0,0.60) 28%, rgba(0,0,0,0) 52%);
+  display: flex; align-items: flex-end;
+}
+.em-prod-text { flex: 1; padding: 0 0 10px 10px; display: flex; flex-direction: column; justify-content: flex-end; }
+.em-prod-tag { font-size: 7px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #00C2C7; margin-bottom: 3px; display: block; }
+.em-prod-name { font-size: 10px; font-weight: 800; text-transform: uppercase; color: #fff; line-height: 1.2; margin-bottom: 4px; display: block; }
+.em-prod-price { font-size: 10px; font-weight: 600; color: #fff; display: block; }
+.em-prod-price s { color: #5B748A; margin-right: 3px; font-size: 9px; }
+.em-prod-cta-col { padding: 0 10px 10px 6px; display: flex; align-items: flex-end; flex-shrink: 0; }
+.em-prod-cta {
+  display: inline-block; background: #00C2C7; color: #0D1B2A;
+  font-size: 7px; font-weight: 700; letter-spacing: 0.2em;
+  text-transform: uppercase; padding: 6px 9px;
+  text-decoration: none; border-radius: 1px; white-space: nowrap;
+}
+
+/* ─────────────────────────────────────────
+   [BLOCK 6] SOCIAL PROOF / REVIEWS
+   Klaviyo: Text block
+   Background: Dark navy — trust building
+   ───────────────────────────────────────── */
+.em-reviews { background: #111111; padding: 28px; }
+.em-reviews-eye {
+  font-size: 9px; font-weight: 600; letter-spacing: 0.28em;
+  text-transform: uppercase; color: #5B748A; text-align: center; margin-bottom: 8px;
+}
+.em-reviews-h { font-size: 18px; font-weight: 800; text-transform: uppercase; color: #F5F5F5; text-align: center; margin-bottom: 18px; }
+.em-review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.em-review {
+  background: rgba(255,255,255,0.04); border: 0.5px solid rgba(255,255,255,0.07);
+  border-left: 2px solid #00C2C7; padding: 14px;
+}
+.em-stars { color: #00C2C7; font-size: 10px; letter-spacing: 2px; margin-bottom: 8px; display: block; }
+.em-review-text { font-size: 12px; line-height: 1.65; color: rgba(255,255,255,0.82); font-style: italic; margin-bottom: 8px; }
+.em-review-author { font-size: 8px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #5B748A; }
+
+/* ─────────────────────────────────────────
+   [BLOCK 7] CATEGORY TILES (2-column)
+   Klaviyo: Image block × 2 columns
+   Images: Lifestyle/ocean environment — 285×130px each
+   ───────────────────────────────────────── */
+.em-cats { background: #0D1B2A; padding: 24px 12px 28px; }
+.em-cats-eye {
+  font-size: 9px; font-weight: 600; letter-spacing: 0.28em;
+  text-transform: uppercase; color: #5B748A; text-align: center; margin-bottom: 6px;
+}
+.em-cats-h { font-size: 18px; font-weight: 800; text-transform: uppercase; color: #F5F5F5; text-align: center; margin-bottom: 14px; }
+.em-cats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+.em-cat { position: relative; overflow: hidden; height: 118px; display: flex; align-items: flex-end; border-radius: 1px; }
+.em-cat-bg { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-size: cover; background-position: center; background-color: #162c40; }
+.em-cat-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: linear-gradient(0deg, rgba(0,0,0,0.86) 0%, rgba(0,0,0,0.4) 40%, rgba(0,0,0,0) 65%); }
+.em-cat-text { position: relative; z-index: 2; padding: 0 12px 10px; width: 100%; }
+.em-cat-name { font-size: 11px; font-weight: 800; text-transform: uppercase; color: #fff; display: block; margin-bottom: 2px; }
+.em-cat-sub { font-size: 8px; font-weight: 700; letter-spacing: 0.12em; color: #00C2C7; }
+
+/* ─────────────────────────────────────────
+   [BLOCK 8] FINAL CTA
+   Klaviyo: Text + button block
+   Background: Deep navy — strong close
+   ───────────────────────────────────────── */
+.em-cta { background: linear-gradient(180deg, #0a1520 0%, #080f18 100%); padding: 52px 40px; text-align: center; }
+.em-cta-eye {
+  font-size: 9px; font-weight: 600; letter-spacing: 0.28em;
+  text-transform: uppercase; color: #5B748A; margin-bottom: 12px;
+}
+.em-cta-h3 {
+  font-size: 28px; font-weight: 800; text-transform: uppercase;
+  color: #F5F5F5; line-height: 1; letter-spacing: -0.3px; margin-bottom: 14px;
+}
+.em-cta-sub { font-size: 14px; line-height: 1.7; color: #7C8792; margin-bottom: 28px; }
+.em-cta-btn {
+  display: inline-block; background: #00C2C7; color: #0D1B2A;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.32em;
+  text-transform: uppercase; padding: 15px 42px;
+  text-decoration: none; border-radius: 1px;
+}
+.em-cta-sec {
+  display: block; margin-top: 16px; font-size: 11px; color: #5B748A;
+  text-decoration: underline; letter-spacing: 0.08em;
+}
+
+/* ─────────────────────────────────────────
+   [BLOCK 9] FOOTER
+   Klaviyo: Footer block
+   Standard legal + social links
+   ───────────────────────────────────────── */
+.em-ftr { background: #0D1B2A; border-top: 1px solid rgba(0,194,199,0.2); padding: 32px 24px; text-align: center; }
+.em-ftr-logo {
+  height: 22px; margin-bottom: 16px; display: inline-block;
+  font-size: 14px; font-weight: 700; letter-spacing: 0.3em; color: #F5F5F5;
+}
+/* Replace with: <img src="[LOGO URL HERE]" height="22" alt="Shark Eyes"> */
+.em-ftr-soc { font-size: 10px; color: #5B748A; letter-spacing: 0.1em; margin-bottom: 12px; }
+.em-ftr-soc a { color: #5B748A; text-decoration: none; }
+.em-ftr-leg { font-size: 10px; line-height: 1.7; color: #3a4a56; margin-bottom: 10px; }
+.em-ftr-unsub { font-size: 10px; color: #3a4a56; }
+.em-ftr-unsub a { color: #5B748A; text-decoration: underline; }
+
+/* ── MOBILE RESPONSIVE ── */
+@media only screen and (max-width: 480px) {
+  .em-scrim-inner { max-width: 90%; }
+  .em-headline { font-size: 28px; }
+  .em-body { padding: 32px 24px 28px; }
+  .em-body-h2 { font-size: 22px; }
+  .em-products { padding: 24px 10px 28px; }
+  .em-prod-grid { grid-template-columns: 1fr 1fr; gap: 4px; }
+  .em-prod-img, .em-prod-img-placeholder { height: 180px; }
+  .em-prod-grid .em-prod-card:last-child { display: none; }
+  .em-review-grid { grid-template-columns: 1fr; }
+  .em-cats-grid { grid-template-columns: 1fr; }
+  .em-cat { height: 100px; }
+  .em-cta { padding: 36px 24px; }
+  .em-cta-h3 { font-size: 22px; }
+  .em-body-btn, .em-cta-btn { padding: 14px 28px; width: 100%; display: block; text-align: center; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="em">
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 1] HEADER / LOGO
+       Klaviyo: Image block | Replace with logo PNG
+  ══════════════════════════════════════ -->
+  <div class="em-hdr">
+    <span class="em-hdr-logo">SHARK EYES</span>
+    <!-- Replace above span with:
+    <img src="[LOGO URL HERE]" height="28" alt="Shark Eyes">
+    -->
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 2] HERO IMAGE + OVERLAY COPY
+       Klaviyo: Image block
+       Image brief: Ocean action shot — surfer/diver/spearo
+       600 × 420px · dark, dramatic, real environment
+       Avoid: influencer/fashion style, studio shots
+  ══════════════════════════════════════ -->
+  <div class="em-hero">
+    <div class="em-hero-placeholder">[ HERO IMAGE — 600 × 420px · Ocean action ]</div>
+    <!-- Replace placeholder div with:
+    <img src="[HERO IMAGE URL HERE]" width="600" alt="[alt text]">
+    -->
+    <div class="em-scrim">
+      <div class="em-scrim-inner">
+        <span class="em-kicker">[ EYEBROW TEXT — e.g. NEW ARRIVAL · SALE LIVE · LIMITED TIME ]</span>
+        <div class="em-headline">[ HEADLINE<br><span>GOES HERE ]</span></div>
+        <span class="em-tagline">[ Supporting subline — one clear sentence, 12–16 words max ]</span>
+        <a class="em-hero-btn" href="[URL HERE]">[ CTA TEXT ] →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 3] ANNOUNCEMENT BAR (optional)
+       Klaviyo: Text block | Remove if not needed
+       Use for: % off · free shipping · end date
+  ══════════════════════════════════════ -->
+  <div class="em-bar">
+    [ ANNOUNCEMENT · e.g. UP TO 30% OFF SITEWIDE · FREE SHIPPING ON ORDERS OVER $150 ]
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 4] BODY COPY
+       Klaviyo: Text block
+       Keep to 3–5 sentences max
+       Blend technical detail + lifestyle aspiration
+  ══════════════════════════════════════ -->
+  <div class="em-body">
+    <div class="em-body-eye">[ SECTION LABEL — e.g. THE DETAILS · NEW SEASON · WHY IT MATTERS ]</div>
+    <div class="em-body-h2">[ SECTION HEADLINE ]</div>
+    <p class="em-body-p">
+      [ Primary body copy — clear, concise, technically grounded. Lead with the product benefit or campaign reason. One short paragraph. ]
+    </p>
+    <p class="em-body-p">
+      [ Optional second paragraph — expand briefly if needed, or remove. ]
+    </p>
+    <a class="em-body-btn" href="[URL HERE]">[ PRIMARY CTA ] →</a>
+    <a class="em-body-sec" href="[URL HERE]">[ Secondary link text ] →</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 5] PRODUCT GRID — 3 COLUMN
+       Klaviyo: Image × 3 blocks side by side
+       Image brief: Product on clean bg or water texture
+       Each card: 192 × 240px · product-first
+       Remove block if not showcasing products
+  ══════════════════════════════════════ -->
+  <div class="em-products">
+    <div class="em-prod-lbl">[ SECTION LABEL — e.g. FEATURED PRODUCTS · SHOP THE RANGE ]</div>
+    <div class="em-prod-h">[ Product Section Headline ]</div>
+    <div class="em-prod-grid">
+
+      <!-- Product Card 1 -->
+      <a class="em-prod-card" href="[PRODUCT 1 URL]" style="text-decoration:none;">
+        <div class="em-prod-img-placeholder">[ PRODUCT 1 IMAGE ]</div>
+        <!-- Replace with: <img class="em-prod-img" src="[IMAGE URL]" alt="[product name]"> -->
+        <div class="em-prod-card-overlay">
+          <div class="em-prod-text">
+            <span class="em-prod-tag">[ TAG — e.g. BEST SELLER ]</span>
+            <span class="em-prod-name">[ Product Name ]</span>
+            <span class="em-prod-price">$[ PRICE ]</span>
+          </div>
+          <div class="em-prod-cta-col">
+            <span class="em-prod-cta">SHOP</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Product Card 2 -->
+      <a class="em-prod-card" href="[PRODUCT 2 URL]" style="text-decoration:none;">
+        <div class="em-prod-img-placeholder">[ PRODUCT 2 IMAGE ]</div>
+        <div class="em-prod-card-overlay">
+          <div class="em-prod-text">
+            <span class="em-prod-tag">[ TAG ]</span>
+            <span class="em-prod-name">[ Product Name ]</span>
+            <span class="em-prod-price">$[ PRICE ]</span>
+          </div>
+          <div class="em-prod-cta-col">
+            <span class="em-prod-cta">SHOP</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Product Card 3 -->
+      <a class="em-prod-card" href="[PRODUCT 3 URL]" style="text-decoration:none;">
+        <div class="em-prod-img-placeholder">[ PRODUCT 3 IMAGE ]</div>
+        <div class="em-prod-card-overlay">
+          <div class="em-prod-text">
+            <span class="em-prod-tag">[ TAG ]</span>
+            <span class="em-prod-name">[ Product Name ]</span>
+            <span class="em-prod-price">$[ PRICE ]</span>
+          </div>
+          <div class="em-prod-cta-col">
+            <span class="em-prod-cta">SHOP</span>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 6] SOCIAL PROOF / REVIEWS
+       Klaviyo: Text block
+       Pull from Shopify reviews or Google
+       Remove block if reviews not available
+  ══════════════════════════════════════ -->
+  <div class="em-reviews">
+    <div class="em-reviews-eye">WHAT CUSTOMERS SAY</div>
+    <div class="em-reviews-h">Trusted By Ocean Users</div>
+    <div class="em-review-grid">
+      <div class="em-review">
+        <span class="em-stars">★★★★★</span>
+        <div class="em-review-text">"[ Insert genuine customer review — 1–2 sentences, specific and authentic ]"</div>
+        <div class="em-review-author">[ First Name, Location ]</div>
+      </div>
+      <div class="em-review">
+        <span class="em-stars">★★★★★</span>
+        <div class="em-review-text">"[ Insert genuine customer review — 1–2 sentences, specific and authentic ]"</div>
+        <div class="em-review-author">[ First Name, Location ]</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 7] CATEGORY TILES — 2 COLUMN
+       Klaviyo: Image × 2 blocks
+       Image brief: Lifestyle environment shots
+       Each tile: 285 × 118px · ocean/coastline
+       Remove block if not needed for campaign
+  ══════════════════════════════════════ -->
+  <div class="em-cats">
+    <div class="em-cats-eye">[ SECTION LABEL — e.g. EXPLORE THE RANGE ]</div>
+    <div class="em-cats-h">[ Category Section Headline ]</div>
+    <div class="em-cats-grid">
+
+      <a class="em-cat" href="[CATEGORY 1 URL]" style="text-decoration:none;">
+        <div class="em-cat-bg" style="background-image: url('[CATEGORY 1 IMAGE URL HERE]');"></div>
+        <div class="em-cat-overlay"></div>
+        <div class="em-cat-text">
+          <span class="em-cat-name">[ Category 1 Name ]</span>
+          <span class="em-cat-sub">[ Short descriptor ]</span>
+        </div>
+      </a>
+
+      <a class="em-cat" href="[CATEGORY 2 URL]" style="text-decoration:none;">
+        <div class="em-cat-bg" style="background-image: url('[CATEGORY 2 IMAGE URL HERE]');"></div>
+        <div class="em-cat-overlay"></div>
+        <div class="em-cat-text">
+          <span class="em-cat-name">[ Category 2 Name ]</span>
+          <span class="em-cat-sub">[ Short descriptor ]</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 8] FINAL CTA
+       Klaviyo: Text + button block
+       Strong close — one clear action
+  ══════════════════════════════════════ -->
+  <div class="em-cta">
+    <div class="em-cta-eye">[ EYEBROW — e.g. LIMITED TIME · NEW SEASON · THIS WEEK ONLY ]</div>
+    <div class="em-cta-h3">[ Final headline.<br>One punchy thought. ]</div>
+    <div class="em-cta-sub">[ Supporting line — calm confidence, no hype. 1 sentence. ]</div>
+    <a class="em-cta-btn" href="[URL HERE]">[ FINAL CTA ] →</a>
+    <a class="em-cta-sec" href="[URL HERE]">[ Optional secondary link ]</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       [BLOCK 9] FOOTER
+       Klaviyo: Footer block (standard)
+       Always include Klaviyo unsubscribe tag:
+       {% unsubscribe %}
+  ══════════════════════════════════════ -->
+  <div class="em-ftr">
+    <span class="em-ftr-logo">SHARK EYES</span>
+    <!-- Replace with: <img src="[LOGO URL HERE]" height="22" alt="Shark Eyes"> -->
+    <div class="em-ftr-soc">
+      <a href="https://instagram.com/sharkeyesglobal">Instagram</a> &nbsp;·&nbsp;
+      <a href="https://facebook.com/sharkeyesglobal">Facebook</a> &nbsp;·&nbsp;
+      <a href="#">YouTube</a>
+    </div>
+    <div class="em-ftr-leg">
+      Shark Eyes Global Pty Ltd · Australia<br>
+      You're receiving this because you subscribed to Shark Eyes marketing emails.
+    </div>
+    <div class="em-ftr-unsub">
+      <a href="{{ unsubscribe_link }}">Unsubscribe</a> &nbsp;·&nbsp;
+      <a href="{{ preferences_link }}">Update Preferences</a>
+    </div>
+  </div>
+
+</div><!-- /.em -->
+</div><!-- /.wrap -->
+</body>
+</html>
